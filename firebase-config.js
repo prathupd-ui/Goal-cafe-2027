@@ -1,10 +1,8 @@
-// Replace the block below with the firebaseConfig block that Firebase shows you.
-// Copy only from "const firebaseConfig = {" down to "};"  Leave out any "import" lines.
 const firebaseConfig = {
-  apiKey: "PASTE-HERE",
-  authDomain: "PASTE-HERE",
-  projectId: "PASTE-HERE",
-  storageBucket: "PASTE-HERE",
-  messagingSenderId: "PASTE-HERE",
-  appId: "PASTE-HERE"
+  apiKey: "AIzaSyDROKVYFmhBA4liXm9mExPsE_n2bVr2_f8",
+  authDomain: "goal-cafe.firebaseapp.com",
+  projectId: "goal-cafe",
+  storageBucket: "goal-cafe.firebasestorage.app",
+  messagingSenderId: "517315903289",
+  appId: "1:517315903289:web:234b2e5a0b1f864cfe32e8"
 };
